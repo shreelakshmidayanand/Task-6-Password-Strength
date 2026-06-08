@@ -1,0 +1,84 @@
+# Task 6 - Create a Strong Password and Evaluate Its Strength
+
+## Objective
+
+To understand what makes a password strong and evaluate password strength using an online password strength checker.
+
+## Tool Used
+
+* PasswordMeter (Online Password Strength Checker)
+
+## Passwords Tested
+
+### 1. Weak Password
+
+Password: password123
+
+Observation:
+
+* Contains common dictionary words.
+* Easy to guess.
+* Vulnerable to dictionary attacks and brute force attacks.
+
+### 2. Medium Password
+
+Password: Shree2025
+
+Observation:
+
+* Contains uppercase and lowercase letters.
+* Includes numbers.
+* More secure than a weak password but lacks special characters.
+
+### 3. Strong Password
+
+Password: S@f3#Cyber!2025
+
+Observation:
+
+* Contains uppercase letters, lowercase letters, numbers, and special characters.
+* Difficult to guess.
+* Provides strong protection against common password attacks.
+
+### 4. Very Strong Password
+
+Password: T!mE#2026$Cyber^Secure&99
+
+Observation:
+
+* Long password length.
+* Uses uppercase letters, lowercase letters, numbers, and symbols.
+* Highly resistant to brute force attacks.
+
+## Password Security Best Practices
+
+1. Use at least 12–16 characters.
+2. Include uppercase and lowercase letters.
+3. Include numbers and special characters.
+4. Avoid dictionary words.
+5. Avoid personal information.
+6. Use a unique password for every account.
+7. Enable Multi-Factor Authentication (MFA).
+8. Use a password manager when possible.
+
+## Common Password Attacks
+
+### Brute Force Attack
+
+An attacker tries every possible password combination until the correct password is found.
+
+### Dictionary Attack
+
+An attacker uses a list of common passwords and dictionary words to guess passwords.
+
+## Findings
+
+* Password complexity significantly improves security.
+* Longer passwords are harder to crack.
+* Special characters increase password strength.
+* Common words make passwords vulnerable to attacks.
+* Strong passwords provide better protection against unauthorized access.
+
+## Conclusion
+
+The password strength evaluation demonstrated that password length, complexity, and uniqueness play a critical role in security. Strong passwords containing uppercase letters, lowercase letters, numbers, and symbols are more resistant to brute force and dictionary attacks.
